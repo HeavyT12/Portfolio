@@ -8,6 +8,14 @@
 		:skills="skills"
 	>
 		<TyTimelineItem
+			:date="new Date('November 2026')"
+			title="FileSets Powered by NucliaDB POC"
+		>
+			NucliaDB, another product under Progress, looked like a good fit for indexing and storing the semantic data of FileSet files.
+			I built a proof of concept of FileSets powered by NucliaDB to evaluate that fit,
+			and it is still being explored as a POC.
+		</TyTimelineItem>
+		<TyTimelineItem
 			:date="new Date('October 2026')"
 			title="FileSet Personal Data Permissions"
 		>
@@ -16,14 +24,6 @@
 			Policies can be set up for individual users or groups so each only sees the files they should have access to.
 			Most of the effort went into designing the policy model so it would be flexible enough for many different setups
 			while remaining easy to reason about.
-		</TyTimelineItem>
-		<TyTimelineItem
-			:date="new Date('November 2026')"
-			title="FileSets Powered by NucliaDB POC"
-		>
-			NucliaDB, another product under Progress, looked like a good fit for indexing and storing the semantic data of FileSet files.
-			I built a proof of concept of FileSets powered by NucliaDB to evaluate that fit,
-			and it is still being explored as a POC.
 		</TyTimelineItem>
 	</TyTimeline>
 </template>

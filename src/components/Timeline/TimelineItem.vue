@@ -222,6 +222,8 @@
 
 		.ty-timeline-item__card-title {
 			word-break: unset;
+			// Vuetify's default nowrap lets one long title widen every card past the screen.
+			white-space: normal;
 		}
 
 		.ty-timeline-item__arrow-container {

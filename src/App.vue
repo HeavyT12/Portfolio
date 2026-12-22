@@ -18,6 +18,7 @@
 			<router-link
 				class="app-bar__brand d-flex align-center"
 				:to="{ name: 'home' }"
+				aria-label="Tyson Farley Portfolio"
 			>
 				<TyImage
 					class="flex-shrink-0"
@@ -25,7 +26,10 @@
 					:width="$vuetify.display.mdAndUp ? 60 : 52"
 				/>
 
-				<div class="mx-2">
+				<div
+					v-if="!$vuetify.display.xs"
+					class="mx-2"
+				>
 					Tyson Farley Portfolio
 				</div>
 			</router-link>

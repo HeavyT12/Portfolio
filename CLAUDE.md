@@ -101,7 +101,8 @@ deploy, so there's no stale-`dist/` footgun and nothing to commit. `base: './'` 
   `TyTimelineItem` auto-formats the date to "Month Year" and auto-collapses cards taller
   than `MAX_CARD_HEIGHT` (180px) behind an expand arrow. **Adding career entries = adding
   `TyTimelineItem`s to the relevant Period component**; register new Period components in
-  [PersonalHistory.vue](src/components/PersonalHistory/PersonalHistory.vue).
+  [PersonalHistory.vue](src/components/PersonalHistory/PersonalHistory.vue). The timeline reads
+  newest-first: new entries go at the **top** of a Period, new Periods just below "Present Day".
 
 - **Timeline color/dense propagation (no `$children`)**: [Timeline.vue](src/components/Timeline/Timeline.vue)
   `provide()`s a `timeline` object with `getColors()` / `getDense()` / `register()`. Each

@@ -8,27 +8,27 @@
 		:skills="skills"
 	>
 		<TyTimelineItem
-			:date="new Date('January 22, 2018')"
-			title="Hired"
+			:date="new Date('March 2021')"
+			title="TPC Training Acquisition"
 		>
-			StateFoodSafety's focus is to provide online food safety education.
-			End users can purchase Food Handler, Food Manager, Food Allergy Awareness,
-			and Alcohol Server/Seller certification training.
-			After which, they can view the online course at their leisure and take the
-			final test from the comfort of their own home.
-			<br>
-			StateFoodSafety's website utilizes a JavaScript front-end and a PHP back-end.
-			This was my first developer job, and I had no previous experience with either.
-			Thanks to hard work, determination, and especially incredible coworkers,
-			I quickly came up to speed on StateFoodSafety's tech stack.
+			Company owners retired and sold StateFoodSafety.
+			<TyLink href="https://www.tpctraining.com">TPC Training</TyLink> is a business comprised of online education subsidiaries.
+			Several months after purchasing StateFoodSafety, TPC took ownership of <TyLink href="https://www.efoodhandlers.com">eFoodHandlers</TyLink> and
+			thus entered with a strong presence into the food handling certification market.
 		</TyTimelineItem>
 		<TyTimelineItem
-			:date="new Date('November 2018')"
-			title="Vue Implementation"
+			:date="new Date('March 2020')"
+			title="Quarantine"
 		>
-			The development team started transitioning the front-end to Vue around this time.
-			This was a time of discovery for my team and me as we explored the new capabilities Vue provided.
-			My Group Purchases, a certification education and management tool, was the first app converted to the new framework.
+			Transitioned to work from home due to the COVID-19 pandemic.
+		</TyTimelineItem>
+		<TyTimelineItem
+			:date="new Date('December 2019')"
+			title="Graduated UVU"
+		>
+			Funded by a full tuition scholarship,
+			I graduated Magna Cum Laude with a Computer Science Bachelor's degree and Spanish minor from
+			<TyLink href="https://www.uvu.edu">Utah Valley University</TyLink>.
 		</TyTimelineItem>
 		<TyTimelineItem
 			:date="new Date('July 2019')"
@@ -42,27 +42,27 @@
 			and to the back-end, building out the supporting database and APIs behind it.
 		</TyTimelineItem>
 		<TyTimelineItem
-			:date="new Date('December 2019')"
-			title="Graduated UVU"
+			:date="new Date('November 2018')"
+			title="Vue Implementation"
 		>
-			Funded by a full tuition scholarship,
-			I graduated Magna Cum Laude with a Computer Science Bachelor's degree and Spanish minor from
-			<TyLink href="https://www.uvu.edu">Utah Valley University</TyLink>.
+			The development team started transitioning the front-end to Vue around this time.
+			This was a time of discovery for my team and me as we explored the new capabilities Vue provided.
+			My Group Purchases, a certification education and management tool, was the first app converted to the new framework.
 		</TyTimelineItem>
 		<TyTimelineItem
-			:date="new Date('March 2020')"
-			title="Quarantine"
+			:date="new Date('January 22, 2018')"
+			title="Hired"
 		>
-			Transitioned to work from home due to the COVID-19 pandemic.
-		</TyTimelineItem>
-		<TyTimelineItem
-			:date="new Date('March 2021')"
-			title="TPC Training Acquisition"
-		>
-			Company owners retired and sold StateFoodSafety.
-			<TyLink href="https://www.tpctraining.com">TPC Training</TyLink> is a business comprised of online education subsidiaries.
-			Several months after purchasing StateFoodSafety, TPC took ownership of <TyLink href="https://www.efoodhandlers.com">eFoodHandlers</TyLink> and
-			thus entered with a strong presence into the food handling certification market.
+			StateFoodSafety's focus is to provide online food safety education.
+			End users can purchase Food Handler, Food Manager, Food Allergy Awareness,
+			and Alcohol Server/Seller certification training.
+			After which, they can view the online course at their leisure and take the
+			final test from the comfort of their own home.
+			<br>
+			StateFoodSafety's website utilizes a JavaScript front-end and a PHP back-end.
+			This was my first developer job, and I had no previous experience with either.
+			Thanks to hard work, determination, and especially incredible coworkers,
+			I quickly came up to speed on StateFoodSafety's tech stack.
 		</TyTimelineItem>
 	</TyTimeline>
 </template>
