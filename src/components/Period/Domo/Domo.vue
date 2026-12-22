@@ -174,6 +174,40 @@
 			Work resumed on the unstructured data offering. The AI Search feature for file sets was further worked on for better content retrieval.
 			File sets were also given a split-file upload feature, allowing clients to upload files in several stages, which was particularly useful for abnormally large files.
 		</TyTimelineItem>
+		<TyTimelineItem
+			:date="new Date('March 2026')"
+			title="FileSet Migration and Hardening"
+		>
+			With FileSets in beta and public release on the horizon, better embedding models and options had become available,
+			and some of our internal settings needed to change to take advantage of them.
+			That meant the knowledge base backing every file set had to be migrated.
+			The new knowledge bases were built in parallel with the existing ones and I swapped each file set over once it was ready,
+			so current beta users experienced no disruption at all.
+		</TyTimelineItem>
+		<TyTimelineItem
+			:date="new Date('May 26, 2026')"
+			title="FileSets Released"
+		>
+			FileSets were released publicly.
+			What began as a long sought after effort in October 2024 was finally in the hands of every Domo customer.
+		</TyTimelineItem>
+		<TyTimelineItem
+			:date="new Date('July 2026')"
+			title="Recall Migration to Multitenancy"
+		>
+			For a long time, Recall, Domo's vector database offering, kept customers well segmented by giving each their own physical resources.
+			That initial implementation was safe, but it was drastically wasteful and carried a high overhead.
+			I redesigned it so customers were consolidated and segmented logically rather than physically,
+			then migrated existing customers' live data over to the new layout.
+			The impact was dramatic: CPU usage of the backing database dropped from 90–100% to 10–20%.
+		</TyTimelineItem>
+		<TyTimelineItem
+			:date="new Date('September 23, 2026')"
+			title="Acquired by Progress"
+		>
+			The company was acquired by Progress.
+			The work on unstructured data and AI carried on.
+		</TyTimelineItem>
 	</TyTimeline>
 </template>
 
@@ -208,7 +242,8 @@
 				'Databricks',
 				'LLMs',
 				'Prompt Engineering',
-				'Vector Databases'
+				'Vector Databases',
+				'Multitenancy'
 			]
 		})
 	};

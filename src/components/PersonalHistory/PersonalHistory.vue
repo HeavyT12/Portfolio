@@ -2,6 +2,7 @@
 	<div class="personal-history">
 		<StateFoodSafety :dense="dense" />
 		<Domo :dense="dense" />
+		<ProgressSoftware :dense="dense" />
 		<div
 			class="text-h4"
 			:class="presentClasses"
@@ -13,6 +14,7 @@
 
 <script>
 	import Domo from '@/components/Period/Domo/Domo.vue';
+	import ProgressSoftware from '@/components/Period/ProgressSoftware/ProgressSoftware.vue';
 	import StateFoodSafety from '@/components/Period/StateFoodSafety/StateFoodSafety.vue';
 
 	export default {
@@ -23,6 +25,7 @@
 		components: {
 			StateFoodSafety,
 			Domo,
+			ProgressSoftware,
 		},
 
 		props: {
